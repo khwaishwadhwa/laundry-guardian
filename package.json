@@ -1,0 +1,28 @@
+{
+  "name": "laundry-guardian",
+  "version": "1.0.0",
+  "description": "IoT hostel laundry tracking - backend + dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node start.js",
+    "bridge": "node bridge.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "serialport": "^12.0.0",
+    "@serialport/parser-readline": "^12.0.0"
+  },
+  "bin": "server.js",
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "pkg": {
+    "assets": [
+      "public/**/*",
+      "node_modules/@serialport/bindings-cpp/prebuilds/**/*"
+    ]
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
